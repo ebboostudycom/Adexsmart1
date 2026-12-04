@@ -1,52 +1,148 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#101b35">
-<title>Adex Smart Study</title>
-<style>
-:root{--bg:#0b1224;--panel:#131f38;--panel2:#192946;--ink:#edf3ff;--muted:#aab8d0;--line:#2a3a59;--accent:#55d6be;--blue:#7da8ff}
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 85% 0%,#1b3454 0,transparent 34%),var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
-a{color:inherit;text-decoration:none}.wrap{max-width:1120px;margin:auto;padding:22px}.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:8px 0 28px}.brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:1.12rem}.logo{width:42px;height:42px;border-radius:13px;background:linear-gradient(135deg,var(--accent),#6e9cff);display:grid;place-items:center;color:#071528;font-weight:900}.pill{border:1px solid var(--line);padding:7px 12px;border-radius:999px;color:var(--muted);font-size:.82rem}
-.hero{padding:48px 0 34px;max-width:760px}.eyebrow{color:var(--accent);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:.78rem}.hero h1{font-size:clamp(2.3rem,7vw,4.4rem);line-height:1.06;margin:14px 0}.hero p{color:var(--muted);font-size:1.08rem;max-width:650px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}.btn{border:0;border-radius:12px;padding:12px 18px;font-weight:750;cursor:pointer;background:var(--accent);color:#071a25}.btn.secondary{background:transparent;border:1px solid var(--line);color:var(--ink)}
-.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;margin:26px 0}.card{background:linear-gradient(160deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:18px;padding:20px;min-height:170px}.icon{font-size:1.5rem}.card h3{margin:12px 0 5px}.card p,.muted{color:var(--muted);margin:0;font-size:.94rem}
-.workspace{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:28px 0 42px}.workspace .card{min-height:0}textarea,input,select{width:100%;background:#0c172b;border:1px solid var(--line);border-radius:11px;color:var(--ink);padding:12px;font:inherit;margin:8px 0 12px}textarea{min-height:125px;resize:vertical}.output{white-space:pre-wrap;background:#0c172b;border:1px dashed var(--line);border-radius:11px;padding:13px;color:var(--muted);min-height:90px;margin-top:12px}
-.notice{border-left:3px solid var(--blue);padding:12px 15px;background:#13233d;border-radius:0 12px 12px 0;color:var(--muted);font-size:.9rem;margin:18px 0}
-footer{border-top:1px solid var(--line);padding:22px 0;color:var(--muted);font-size:.85rem}
-@media(max-width:760px){.grid{grid-template-columns:1fr 1fr}.workspace{grid-template-columns:1fr}.hero{padding-top:30px}}@media(max-width:480px){.grid{grid-template-columns:1fr}.wrap{padding:16px}.hero h1{font-size:2.5rem}}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1220">
+  <meta name="description" content="The portfolio of Ebisa Jemal Yuya — medical student at Haramaya University, aspiring physician, and emerging software builder.">
+  <meta property="og:title" content="Ebisa Jemal Yuya | Medicine • Technology • Learning">
+  <meta property="og:description" content="A medical student building at the intersection of healthcare, education, and technology.">
+  <title>Ebisa Jemal Yuya | Personal Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#0b1220;--surface:#111d30;--surface2:#16243a;--text:#edf4ff;--muted:#a8b7cc;--line:#263852;--mint:#65e0c1;--blue:#91b5ff;--max:1100px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#1b3550 0,transparent 35%),var(--bg);color:var(--text);font:16px/1.7 "DM Sans",system-ui,sans-serif}a{color:inherit;text-decoration:none}a:focus-visible,button:focus-visible{outline:3px solid var(--mint);outline-offset:4px}.container{width:min(var(--max),calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:10;background:#0b1220eF;backdrop-filter:blur(14px);border-bottom:1px solid #263852aa}.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font:800 1rem Manrope,sans-serif;letter-spacing:-.03em}.brand span{color:var(--mint)}nav{display:flex;gap:24px;align-items:center}nav a{font-size:.9rem;color:var(--muted)}nav a:hover{color:var(--mint)}.menu{display:none;background:none;border:1px solid var(--line);border-radius:10px;color:var(--text);padding:8px 12px}
+.hero{padding:104px 0 90px;display:grid;grid-template-columns:1.5fr .8fr;gap:60px;align-items:center}.kicker{color:var(--mint);font-weight:700;text-transform:uppercase;letter-spacing:.16em;font-size:.76rem}.hero h1{font:800 clamp(2.7rem,7vw,5.4rem)/1.05 Manrope,sans-serif;letter-spacing:-.065em;margin:18px 0}.hero h1 em{font-style:normal;color:var(--mint)}.lead{font-size:1.13rem;color:var(--muted);max-width:660px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.button{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 18px;border-radius:11px;font-weight:700;border:1px solid var(--line);transition:.2s}.button.primary{background:var(--mint);color:#082018;border-color:var(--mint)}.button:hover{transform:translateY(-2px)}.hero-panel{border:1px solid var(--line);border-radius:24px;padding:28px;background:linear-gradient(145deg,#1b3048,#101b2d);box-shadow:0 25px 70px #0003}.monogram{width:76px;height:76px;border-radius:22px;background:linear-gradient(135deg,var(--mint),var(--blue));display:grid;place-items:center;color:#09202a;font:800 2rem Manrope}.hero-panel h2{font:700 1.25rem Manrope;margin:20px 0 5px}.hero-panel p{margin:0;color:var(--muted)}.status{display:inline-flex;align-items:center;gap:8px;color:var(--mint);font-size:.83rem;margin-top:22px}.status:before{content:"";width:8px;height:8px;border-radius:50%;background:var(--mint);box-shadow:0 0 0 5px #65e0c122}
+section.content{padding:76px 0;border-top:1px solid #26385288}.section-head{max-width:650px;margin-bottom:32px}.section-head .kicker{margin-bottom:10px}.section-head h2{font:800 clamp(2rem,4vw,3rem)/1.15 Manrope,sans-serif;letter-spacing:-.045em;margin:0 0 12px}.section-head p{color:var(--muted);margin:0}.about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:18px}.panel,.project{background:linear-gradient(145deg,var(--surface2),var(--surface));border:1px solid var(--line);border-radius:18px;padding:24px}.panel p{color:var(--muted);margin:0 0 14px}.facts{display:grid;gap:12px}.fact{padding:15px 0;border-bottom:1px solid var(--line)}.fact:last-child{border:0}.fact small{display:block;color:var(--muted);font-size:.78rem}.fact strong{font-weight:600}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.project{display:flex;flex-direction:column;min-height:240px}.project .symbol{font-size:1.55rem}.project h3{font:700 1.2rem Manrope;margin:14px 0 7px}.project p{color:var(--muted);font-size:.94rem;margin:0 0 20px}.project a{margin-top:auto;color:var(--mint);font-weight:700;font-size:.9rem}.taglist{display:flex;flex-wrap:wrap;gap:9px}.tag{border:1px solid var(--line);border-radius:999px;padding:7px 12px;color:#d7e5f8;background:#111e31;font-size:.88rem}.skill-note{color:var(--muted);font-size:.9rem;margin-top:18px}
+.timeline{border-left:1px solid #42617e;margin-left:7px;padding-left:26px;display:grid;gap:24px}.milestone{position:relative}.milestone:before{content:"";position:absolute;left:-32px;top:8px;width:10px;height:10px;border-radius:50%;background:var(--mint);box-shadow:0 0 0 5px #65e0c11a}.milestone small{color:var(--mint);font-weight:700}.milestone h3{font:700 1.1rem Manrope;margin:4px 0}.milestone p{color:var(--muted);margin:0}
+.contact{display:flex;justify-content:space-between;align-items:center;gap:30px;padding:32px;border:1px solid var(--line);border-radius:20px;background:linear-gradient(120deg,#172b40,#111d30)}.contact h2{font:800 clamp(1.8rem,4vw,2.7rem)/1.15 Manrope;margin:0 0 8px}.contact p{color:var(--muted);margin:0}.contact-actions{display:flex;gap:10px;flex-wrap:wrap}
+footer{padding:28px 0;color:var(--muted);font-size:.86rem}.footer-row{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:800px){.hero{grid-template-columns:1fr;gap:35px;padding:75px 0}.hero-panel{max-width:460px}.about-grid{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}.contact{align-items:flex-start;flex-direction:column}}
+@media(max-width:560px){.container{width:min(100% - 30px,var(--max))}.menu{display:block}nav{display:none;position:absolute;top:76px;left:0;right:0;padding:18px 22px 22px;background:#0b1220;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}nav.open{display:flex}.cards{grid-template-columns:1fr}.hero h1{font-size:2.8rem}section.content{padding:58px 0}.contact{padding:24px}}
+  </style>
 </head>
 <body>
-<div class="wrap">
-<header class="top"><a class="brand" href="#"><span class="logo">A</span><span>Adex Smart Study</span></a><span class="pill">Your learning companion</span></header>
-<main>
-<section class="hero">
-<div class="eyebrow">Learn smarter • Understand deeply • Achieve more</div>
-<h1>Make every study session count.</h1>
-<p>A focused learning space for organized notes, clear explanations, practice questions and better study habits.</p>
-<div class="actions"><a class="btn" href="#workspace">Start studying</a><a class="btn secondary" href="#tools">Explore tools</a></div>
-</section>
-<section id="tools" class="grid">
-<article class="card"><div class="icon">📚</div><h3>Study notes</h3><p>Organize learning materials by course, topic and subject.</p></article>
-<article class="card"><div class="icon">🧠</div><h3>AI study assistant</h3><p>Ask questions and get step-by-step explanations. Secure AI connection is not configured yet.</p></article>
-<article class="card"><div class="icon">✍️</div><h3>Question practice</h3><p>Prepare MCQs, test understanding and review explanations.</p></article>
-<article class="card"><div class="icon">⚡</div><h3>Smart summaries</h3><p>Turn long study material into concise revision points.</p></article>
-<article class="card"><div class="icon">🎯</div><h3>Study goals</h3><p>Set clear targets and build a consistent learning routine.</p></article>
-<article class="card"><div class="icon">📈</div><h3>Progress tracking</h3><p>Keep track of topics studied and areas to review.</p></article>
-</section>
-<div class="notice">This is the first public starter version. The tools below work locally in your browser; Gemini-powered answers, accounts, cloud notes and saved progress need a secure backend before they can be enabled.</div>
-<section id="workspace" class="workspace">
-<article class="card"><h2>Quick study notes</h2><p class="muted">Write or paste a note to organize your thoughts.</p><input id="noteTitle" placeholder="Topic title (e.g. Resting membrane potential)"><textarea id="noteText" placeholder="Write your key points here..."></textarea><button class="btn" id="saveNote">Save note on this device</button><div class="output" id="noteOutput">Your saved note will appear here.</div></article>
-<article class="card"><h2>Practice question builder</h2><p class="muted">Create a simple practice prompt from a topic.</p><input id="topic" placeholder="Enter a topic (e.g. autonomic nervous system)"><select id="level"><option>Beginner</option><option selected>University</option><option>Advanced</option></select><button class="btn" id="makePrompt">Create practice prompt</button><div class="output" id="promptOutput">Your practice prompt will appear here.</div></article>
-</section>
+<header>
+  <div class="container nav">
+    <a class="brand" href="#home">EBISA <span>JEMAL YUYA</span></a>
+    <button class="menu" id="menuButton" aria-expanded="false" aria-controls="siteNav">Menu</button>
+    <nav id="siteNav" aria-label="Main navigation">
+      <a href="#about">About</a><a href="#education">Education</a><a href="#ambitions">Ambitions</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+<main id="home">
+  <div class="container hero">
+    <div>
+      <div class="kicker">Medicine · Technology · Purpose</div>
+      <h1>Curious mind.<br><em>Purposeful work.</em></h1>
+      <p class="lead">I’m Ebisa Jemal Yuya, a medical student at Haramaya University with a growing interest in the connections between human health, education, and technology. I’m learning, building, and working toward a future where knowledge can make a practical difference.</p>
+      <div class="actions"><a class="button primary" href="#projects">Explore my work <span aria-hidden="true">↗</span></a><a class="button" href="#contact">Get in touch</a></div>
+    </div>
+    <aside class="hero-panel" aria-label="Profile summary">
+      <div class="monogram" aria-hidden="true">EJ</div>
+      <h2>Medical student & emerging builder</h2>
+      <p>Haramaya University · Ethiopia</p>
+      <div class="status">Open to learning and collaboration</div>
+    </aside>
+  </div>
+
+  <section class="content" id="about">
+    <div class="container">
+      <div class="section-head"><div class="kicker">01 / About me</div><h2>Learning with a reason.</h2><p>A little about who I am and what motivates my work.</p></div>
+      <div class="about-grid">
+        <article class="panel">
+          <p>I am a medical student who believes that strong foundations matter. In medicine, that means understanding the science behind the human body and developing the discipline to keep learning. In technology, it means turning ideas into useful, reliable tools.</p>
+          <p>I’m especially interested in educational technology and digital products that can make learning clearer and more accessible. I approach new challenges with curiosity, consistency, and a willingness to improve through feedback.</p>
+          <p>My long-term aim is to grow into a skilled physician while also developing the technical ability to build solutions that serve learners and communities.</p>
+        </article>
+        <aside class="panel facts">
+          <div class="fact"><small>Based in</small><strong>Ethiopia</strong></div>
+          <div class="fact"><small>Current focus</small><strong>Medical studies & software development</strong></div>
+          <div class="fact"><small>Academic institution</small><strong>Haramaya University</strong></div>
+          <div class="fact"><small>Languages</small><strong>Afaan Oromoo · English</strong></div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="content" id="education">
+    <div class="container">
+      <div class="section-head"><div class="kicker">02 / Education</div><h2>Building a strong foundation.</h2><p>My current academic journey and the subjects shaping how I think.</p></div>
+      <div class="panel">
+        <div class="timeline">
+          <div class="milestone"><small>2025 – Present</small><h3>Medicine · Haramaya University</h3><p>Studying medicine at the College of Health and Medical Sciences. Current learning includes anatomy, physiology, biochemistry, histology, embryology, and public-health foundations.</p></div>
+          <div class="milestone"><small>Earlier education</small><h3>Primary and secondary education</h3><p>Completed foundational schooling in Ethiopia before joining university. My educational journey has strengthened my commitment to learning and service.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="content" id="ambitions">
+    <div class="container">
+      <div class="section-head"><div class="kicker">03 / Career ambitions</div><h2>Where I’m heading.</h2><p>Long-term goals that guide what I study and build today.</p></div>
+      <div class="cards">
+        <article class="project"><div class="symbol">🩺</div><h3>Become an excellent physician</h3><p>Develop deep medical knowledge, sound clinical reasoning, empathy, and a lifelong commitment to patient care.</p></article>
+        <article class="project"><div class="symbol">🧠</div><h3>Explore neurology and neurosurgery</h3><p>Learn more about the nervous system and explore future specialist pathways as my medical education progresses.</p></article>
+        <article class="project"><div class="symbol">💡</div><h3>Build useful digital products</h3><p>Combine healthcare, education, and software skills to create practical tools that solve real problems.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="content" id="projects">
+    <div class="container">
+      <div class="section-head"><div class="kicker">04 / Selected projects</div><h2>Ideas becoming real projects.</h2><p>A selection of projects I’m developing and learning from. Their features and status may evolve over time.</p></div>
+      <div class="cards">
+        <article class="project"><div class="symbol">📚</div><h3>Adex Smart Study</h3><p>An educational project focused on organized study notes, AI-assisted explanations, practice questions, and better study habits. I’m developing the web experience and exploring secure AI integration.</p><a href="https://github.com/ebboostudycom/Adexsmart1" target="_blank" rel="noopener noreferrer">View GitHub repository ↗</a></article>
+        <article class="project"><div class="symbol">💬</div><h3>Orochat</h3><p>A chat application prototype and a learning project for understanding authentication, databases, and building interactive applications.</p><a href="https://github.com/ebboostudycom" target="_blank" rel="noopener noreferrer">Explore my GitHub ↗</a></article>
+        <article class="project"><div class="symbol">🌱</div><h3>Learning in public</h3><p>Small experiments and ongoing practice in web development, product thinking, and technology for education. More work will be added as projects mature.</p><a href="https://github.com/ebboostudycom" target="_blank" rel="noopener noreferrer">See repositories ↗</a></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="content" id="skills">
+    <div class="container">
+      <div class="section-head"><div class="kicker">05 / Skills & learning</div><h2>Growing through practice.</h2><p>Areas I’m studying and applying. I’m still developing these skills, and I value honest progress over inflated claims.</p></div>
+      <div class="panel">
+        <h3>Medicine & health sciences</h3>
+        <div class="taglist"><span class="tag">Human anatomy</span><span class="tag">Physiology</span><span class="tag">Biochemistry</span><span class="tag">Histology</span><span class="tag">Embryology</span><span class="tag">Public health foundations</span></div>
+        <hr style="border:0;border-top:1px solid var(--line);margin:24px 0">
+        <h3>Technology & product building</h3>
+        <div class="taglist"><span class="tag">HTML & CSS</span><span class="tag">JavaScript fundamentals</span><span class="tag">Git & GitHub</span><span class="tag">Firebase fundamentals</span><span class="tag">API integration concepts</span><span class="tag">Responsive web design</span></div>
+        <hr style="border:0;border-top:1px solid var(--line);margin:24px 0">
+        <h3>Personal strengths</h3>
+        <div class="taglist"><span class="tag">Self-directed learning</span><span class="tag">Problem solving</span><span class="tag">Curiosity</span><span class="tag">Persistence</span><span class="tag">Bilingual communication</span></div>
+        <p class="skill-note">These are learning and practice areas, not claims of professional certification or independent clinical qualification.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="content" id="contact">
+    <div class="container">
+      <div class="contact">
+        <div><div class="kicker">06 / Contact</div><h2>Let’s connect and learn together.</h2><p>For collaboration, project discussions, or learning opportunities, you can reach me through GitHub.</p></div>
+        <div class="contact-actions"><a class="button primary" href="https://github.com/ebboostudycom" target="_blank" rel="noopener noreferrer">GitHub profile ↗</a></div>
+      </div>
+    </div>
+  </section>
 </main>
-<footer>© <span id="year"></span> Adex Smart Study · Built to support curious learners.</footer>
-</div>
+<footer><div class="container footer-row"><span>© <span id="year"></span> Ebisa Jemal Yuya</span><span>Built with curiosity, one step at a time.</span></div></footer>
 <script>
-document.getElementById('year').textContent=new Date().getFullYear();
-document.getElementById('saveNote').addEventListener('click',()=>{const title=document.getElementById('noteTitle').value.trim();const body=document.getElementById('noteText').value.trim();if(!title||!body){document.getElementById('noteOutput').textContent='Please enter both a title and some note content.';return;}try{localStorage.setItem('adex-note-'+title,body);document.getElementById('noteOutput').textContent='Saved on this device: '+title+'\n\n'+body;}catch(e){document.getElementById('noteOutput').textContent='Your browser could not save this note.';}});
-document.getElementById('makePrompt').addEventListener('click',()=>{const topic=document.getElementById('topic').value.trim();const level=document.getElementById('level').value;if(!topic){document.getElementById('promptOutput').textContent='Enter a topic first.';return;}document.getElementById('promptOutput').textContent='Create 10 '+level.toLowerCase()+'-level multiple-choice questions about '+topic+'. Include five answer options (A–E), mark the correct answer, explain why it is correct, and briefly explain why each distractor is incorrect. Cover mechanisms, applications and common misconceptions.\n\nCopy this prompt into an AI assistant until the secure Gemini connection is added.';});
+  document.getElementById('year').textContent = new Date().getFullYear();
+  const menuButton = document.getElementById('menuButton');
+  const siteNav = document.getElementById('siteNav');
+  menuButton.addEventListener('click', () => {
+    const isOpen = siteNav.classList.toggle('open');
+    menuButton.setAttribute('aria-expanded', String(isOpen));
+  });
+  siteNav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+    siteNav.classList.remove('open');
+    menuButton.setAttribute('aria-expanded', 'false');
+  }));
 </script>
 </body>
 </html>
